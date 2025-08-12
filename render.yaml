@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: docx2pdf
+    env: docker
+    autoDeploy: true
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
